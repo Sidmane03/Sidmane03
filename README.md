@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sid</h1>
-<h3 align="center">Full-Stack Developer | AI & Data Science Enthusiast</h3>
+<h3 align="center">MERN Stack | Python | Data Sciencet</h3>
 
 <br>
 
@@ -36,4 +36,4 @@ Python, JavaScript, full-stack web development, or building AI/ML projects.
 <a href="https://visitcount.itsvg.in"><img src="https://komarev.com/ghpvc/?username=Sidmane03&icon=0&color=0" alt="Sidmane03" /></a>
 </p>
 
-<p align="center"><i>Proudly created with <a href="https://gprm.itsvg.in">GPRM</a></i></p>
+
